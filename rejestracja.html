@@ -20,11 +20,11 @@
         
     </header>
     <body>
-    <form id="rejestracja_uzytkownika" action="#" method="POST">
-      <label>E-mail <input type="email" required></label>
-      <label>Wiek <input type="number" min="17" required></label>
-      <label>Hasło <input type="password" minLength="8" required></label>
-      <label>Powtórz hasło <input type="password" minLength="8" required></label>
+    <form id="rejestracja_uzytkownika" action="/rejestracja_uzytkownika.php" method="POST">
+      <label for="e-mail">E-mail <input type="email" name="e-mail" id="e-mail" required></label>
+      <label for="wiek">Wiek <input type="number" min="17" name="wiek" id="wiek" required></label>
+      <label for="haslo1">Hasło <input type="password" minLength="8" name="haslo1" id="haslo1" required></label>
+      <label for="haslo2">Powtórz hasło <input type="password" minLength="8" name="haslo2" id="haslo2" required></label>
       <button type="submit" class="glowny">Zaloguj się</button>
     </form>
 
